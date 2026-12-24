@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: springboot-api
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${KEYCLOAK_ISSUER_URI:http://localhost:9090/realms/Learning}
+
+app:
+  frontend-origins: ${FRONTEND_ORIGINS:http://localhost:5173}
+
+logging:
+  level:
+    root: "info"
